@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Lớp A6 - K23 - YD3</title>
+    <style>
+      /* CSS thiết kế thấp hơn Google Sites 1 bậc (Cổ điển, khối hộp, không dùng phông ngoài) */
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #e9ecef; /* Màu nền xám truyền thống */
+        color: #333333;
+        margin: 0;
+        padding: 0;
+        line-height: 1.5;
+      }
+
+      /* Container chính bọc toàn bộ web */
+      .wrapper {
+        width: 85%;
+        max-width: 900px;
+        margin: 20px auto;
+        background-color: #ffffff;
+        border: 1px solid #cccccc;
+        box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+      }
+
+      /* Phần Header cơ bản */
+      header {
+        background-color: #0056b3; /* Xanh đậm truyền thống */
+        color: white;
+        padding: 30px 20px;
+        text-align: center;
+        border-bottom: 5px solid #003d82;
+      }
+
+      header h1 {
+        margin: 0;
+        font-size: 28px;
+        text-transform: uppercase;
+      }
+
+      header p {
+        margin: 10px 0 0 0;
+        font-size: 16px;
+        font-style: italic;
+      }
+
+      /* Thanh điều hướng cổ điển */
+      nav {
+        background-color: #f1f1f1;
+        border-bottom: 1px solid #ccc;
+        text-align: center;
+        padding: 10px 0;
+      }
+
+      nav a {
+        display: inline-block;
+        color: #0056b3;
+        text-decoration: none;
+        font-weight: bold;
+        padding: 5px 15px;
+        border-right: 1px solid #ccc;
+      }
+
+      nav a:last-child {
+        border-right: none;
+      }
+
+      nav a:hover {
+        color: #ff0000;
+        text-decoration: underline;
+      }
+
+      /* Các khối nội dung */
+      .content-section {
+        padding: 30px;
+        border-bottom: 1px dashed #cccccc;
+      }
+
+      .content-section:last-child {
+        border-bottom: none;
+      }
+
+      h2 {
+        color: #0056b3;
+        border-left: 5px solid #0056b3;
+        padding-left: 10px;
+        font-size: 22px;
+        background-color: #f9f9f9;
+      }
+
+      p,
+      li {
+        font-size: 16px;
+      }
+
+      /* Phần ảnh */
+      .image-box {
+        text-align: center;
+        margin: 20px 0;
+      }
+
+      .image-box img {
+        max-width: 100%;
+        height: auto;
+        border: 2px solid #666;
+      }
+
+      .image-caption {
+        font-size: 14px;
+        color: #555;
+        font-style: italic;
+        margin-top: 5px;
+      }
+
+      /* Bảng danh sách */
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+      }
+
+      table,
+      th,
+      td {
+        border: 1px solid #999;
+      }
+
+      th {
+        background-color: #e0e0e0;
+        padding: 10px;
+        text-align: center;
+      }
+
+      td {
+        padding: 8px;
+        text-align: left;
+      }
+
+      td.center {
+        text-align: center;
+      }
+
+      /* Góc tâm sự */
+      .quote-box {
+        background-color: #eef5ff;
+        border: 1px solid #b3d4ff;
+        padding: 20px;
+        text-align: center;
+        font-size: 18px;
+        font-style: italic;
+        color: #004085;
+        border-radius: 5px; /* Bo góc chút xíu thôi */
+      }
+
+      /* Footer */
+      footer {
+        background-color: #333333;
+        color: #ffffff;
+        text-align: center;
+        padding: 15px;
+        font-size: 14px;
+      }
+
+      /* Nút cuộn lên đầu trang */
+      .back-to-top {
+        display: block;
+        text-align: right;
+        margin-top: 15px;
+        font-size: 14px;
+        color: #0056b3;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- PHẦN ĐẦU TRANG -->
+      <header id="top">
+        <h1>TẬP THỂ LỚP A6 - KHÓA 23</h1>
+        <p>Trường THPT Yên Dũng Số 3 - Nơi Lưu Giữ Thanh Xuân</p>
+      </header>
+
+      <!-- THANH MENU ĐIỀU HƯỚNG BẤM JUMP XUỐNG DƯỚI -->
+      <nav>
+        <a href="#trang-chu">Trang Chủ</a>
+        <a href="#gioi-thieu">Giới Thiệu</a>
+        <a href="#thanh-vien">Thành Viên</a>
+        <a href="#hoat-dong">Hoạt Động</a>
+        <a href="#ky-niem">Góc Kỷ Niệm</a>
+      </nav>
+
+      <!-- 1. TRANG CHỦ -->
+      <div id="trang-chu" class="content-section">
+        <h2>Trang Chủ</h2>
+        <p>
+          Chào mừng các bạn đến với ngôi nhà chung của Tập thể lớp A6 - Khóa 23,
+          trường THPT Yên Dũng số 3, tỉnh Bắc Giang.
+        </p>
+        <p>
+          Website này được tạo ra để lưu giữ những kỷ niệm đẹp nhất của 3 năm
+          cấp ba, những hình ảnh đáng nhớ và là nơi gắn kết các thành viên trong
+          lớp.
+        </p>
+
+        <div class="image-box">
+          <img src="images/tapthe.jpg" alt="" />
+          <div class="image-caption">Hình ảnh tập thể lớp A6 K23</div>
+        </div>
+        <a href="#top" class="back-to-top">↑ Lên đầu trang</a>
+      </div>
+
+      <!-- 2. GIỚI THIỆU -->
+      <div id="gioi-thieu" class="content-section">
+        <h2>Giới Thiệu Chung</h2>
+        <p>
+          Lớp A6 K23 tự hào là một tập thể đoàn kết, học hết sức, chơi hết mình.
+          Dưới sự dìu dắt của giáo viên chủ nhiệm, tập thể lớp luôn cố gắng phấn
+          đấu trong học tập và các phong trào của trường THPT Yên Dũng 3.
+        </p>
+        <ul>
+          <li><strong>Khóa học:</strong> Khóa 23 (K23)</li>
+          <li><strong>Trường:</strong> THPT Yên Dũng Số 3</li>
+          <li>
+            <strong>Khẩu hiệu (Slogan):</strong> A6 - Sinh ra để tỏa sáng!
+          </li>
+        </ul>
+
+        <div class="image-box">
+          <img src="images/gvcn.jpg" alt="" />
+          <div class="image-caption">
+            Cô giáo chủ nhiệm kính mến của tập thể A6
+          </div>
+        </div>
+
+        <a href="#top" class="back-to-top">↑ Lên đầu trang</a>
+      </div>
+
+      <!-- 3. THÀNH VIÊN (BAN CÁN SỰ) -->
+      <div id="thanh-vien" class="content-section">
+        <h2>Thành Viên Cốt Cán Của Lớp</h2>
+        <p>
+          Xin giới thiệu đội ngũ Ban cán sự và các Tổ trưởng - những đầu tàu
+          gương mẫu luôn nhiệt tình vì tập thể A6:
+        </p>
+
+        <table>
+          <tr>
+            <th width="10%">STT</th>
+            <th width="40%">Họ và Tên</th>
+            <th width="50%">Chức Vụ</th>
+          </tr>
+          <tr>
+            <td class="center">1</td>
+            <td><strong>Phạm Trí Quân</strong></td>
+            <td class="center">Lớp Trưởng</td>
+          </tr>
+          <tr>
+            <td class="center">2</td>
+            <td><strong>Lê Trà My</strong></td>
+            <td class="center">Bí Thư</td>
+          </tr>
+          <tr>
+            <td class="center">3</td>
+            <td><strong>Trần Gia Tuấn</strong></td>
+            <td class="center">Xung Kích</td>
+          </tr>
+          <tr>
+            <td class="center">4</td>
+            <td><strong>Nguyễn Thị Thuý Hà</strong></td>
+            <td class="center">Cờ Đỏ</td>
+          </tr>
+          <tr>
+            <td class="center">5</td>
+            <td><strong>Nguyễn Phương Thảo</strong></td>
+            <td class="center">Cờ Đỏ</td>
+          </tr>
+          <tr>
+            <td class="center">6</td>
+            <td><strong>Hà Khánh Linh</strong></td>
+            <td class="center">Tổ Trưởng Tổ 1</td>
+          </tr>
+          <tr>
+            <td class="center">7</td>
+            <td><strong>Lưu Xuân Sơn</strong></td>
+            <td class="center">Tổ Trưởng Tổ 2</td>
+          </tr>
+          <tr>
+            <td class="center">8</td>
+            <td><strong>Hoàng Thanh Huyền</strong></td>
+            <td class="center">Tổ Trưởng Tổ 3</td>
+          </tr>
+          <tr>
+            <td class="center">9</td>
+            <td><strong>Nguyễn Thị Trang</strong></td>
+            <td class="center">Tổ Trưởng Tổ 4</td>
+          </tr>
+        </table>
+        <a href="#top" class="back-to-top">↑ Lên đầu trang</a>
+      </div>
+
+      <!-- 4. HOẠT ĐỘNG -->
+      <div id="hoat-dong" class="content-section">
+        <h2>Hoạt Động Kỷ Niệm</h2>
+        <p>
+          Những khoảnh khắc không thể nào quên của A6 K23 qua các sự kiện nổi
+          bật:
+        </p>
+
+        <div class="image-box">
+          <img src="images/vannghe.jpg" alt="" />
+          <div class="image-caption">
+            Hoạt động văn nghệ 20/11: Tập thể lớp chuẩn bị các tiết mục đặc sắc
+            và tổ chức tri ân giáo viên chủ nhiệm mừng ngày Nhà giáo Việt Nam.
+          </div>
+        </div>
+
+        <div class="image-box">
+          <img src="images/kiyeu3.jpg" alt="" />
+          <img src="images/kiyeu4.jpg" alt="" />
+          <img src="images/kiyeu2.jpg" alt="" />
+          <div class="image-caption">
+            Kỷ yếu A6-K23-YD3: Cùng nhau lưu giữ lại những tháng năm thanh xuân
+            rực rỡ nhất.
+          </div>
+        </div>
+        <a href="#top" class="back-to-top">↑ Lên đầu trang</a>
+      </div>
+
+      <!-- 5. GÓC KỶ NIỆM (TÂM SỰ) -->
+      <div id="ky-niem" class="content-section">
+        <h2>Góc Tâm Sự</h2>
+        <p>
+          Ba năm thanh xuân trôi qua nhanh như một cái chớp mắt. Những bỡ ngỡ
+          ngày đầu bước vào lớp 10 giờ đây đã trở thành những kỷ niệm vô giá.
+        </p>
+
+        <div class="quote-box">
+          "Thanh xuân như một cơn mưa rào, dù cho bạn từng bị cảm lạnh vì tắm
+          mưa, bạn vẫn muốn được đắm mình trong cơn mưa ấy lần nữa. A6 K23 YD3
+          sẽ mãi trong tim mỗi chúng ta!"
+        </div>
+
+        <a href="#top" class="back-to-top">↑ Lên đầu trang</a>
+      </div>
+
+      <!-- FOOTER -->
+      <footer>
+        <p>© 2026 Bản quyền thuộc về Tập thể lớp A6 K23 - THPT Yên Dũng 3.</p>
+        <p>Sản phẩm nộp bài môn STEAM - Nhóm thiết kế Website.</p>
+      </footer>
+    </div>
+  </body>
+</html>
